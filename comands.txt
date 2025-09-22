@@ -1,0 +1,15 @@
+1. cd (name of directory) :- use to change directory or to get into a folder.
+
+2. ls :- to check the file inside a folder.
+
+3. git init :- this will initialize git in the folder. It means git will track the changes in file. 
+
+4. git status :- this command will tell you in which file the changes has been occurred and which file dint added in git.
+
+5. git add . :- it means put all the files of current directory in staging  
+
+6. git commit -m origin "commit message" :- with the help of commit we saw the changes with a massage which tells us what changes has been occurred.
+
+7. git remote add origin (repository url) :- with the help of commit we saw the changes with a message  which tells us what changes has been occurred.
+
+8. pull push -u origin main :- by using this command our code will reach to GitHub.
